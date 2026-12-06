@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>باب الحيض — أخصر المختصرات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #fbf8f1;
+      --bg-card: #ffffff;
+      --bg-subtle: #f3ede0;
+      --border-color: #e2d8c5;
+      --text-primary: #1e2229;
+      --text-secondary: #525966;
+      --accent: #a62646;
+      --accent-soft: #f9e6eb;
+      --accent-border: #e5a3b3;
+      --forbidden: #b91c1c;
+      --forbidden-bg: #fef2f2;
+      --forbidden-border: #fecaca;
+      --permissible: #047857;
+      --permissible-bg: #ecfdf5;
+      --permissible-border: #a7f3d0;
+      --number-color: #b45309;
+      --number-bg: #fffbeb;
+      --number-border: #fde68a;
+      --shadow: 0 4px 16px rgba(30, 34, 41, 0.06);
+      --content-scale: 1;
+    }
+
+    html.dark {
+      --bg-page: #111318;
+      --bg-card: #191d26;
+      --bg-subtle: #222733;
+      --border-color: #2f3646;
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --accent: #f45b7a;
+      --accent-soft: rgba(244, 91, 122, 0.14);
+      --accent-border: rgba(244, 91, 122, 0.4);
+      --forbidden: #f87171;
+      --forbidden-bg: rgba(248, 113, 113, 0.12);
+      --forbidden-border: rgba(248, 113, 113, 0.35);
+      --permissible: #34d399;
+      --permissible-bg: rgba(52, 211, 153, 0.12);
+      --permissible-border: rgba(52, 211, 153, 0.35);
+      --number-color: #fbbf24;
+      --number-bg: rgba(251, 191, 36, 0.12);
+      --number-border: rgba(251, 191, 36, 0.35);
+      --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'IBM Plex Sans Arabic', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.7;
+      transition: background-color 0.25s, color 0.25s;
+      padding-bottom: 84px;
+    }
+
+    .matn-font {
+      font-family: 'Amiri', serif;
+    }
+
+    /* Isolated scalable content text */
+    .scalable-text {
+      font-size: calc(1rem * var(--content-scale));
+      line-height: 1.85;
+    }
+    .scalable-matn {
+      font-family: 'Amiri', serif;
+      font-size: calc(1.25rem * var(--content-scale));
+      line-height: 1.9;
+    }
+    .scalable-sm {
+      font-size: calc(0.92rem * var(--content-scale));
+      line-height: 1.75;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      padding: 12px 16px;
+      box-shadow: var(--shadow);
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.25;
+    }
+    .brand p {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .control-group {
+      display: flex;
+      align-items: center;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 2px;
+    }
+    .ctrl-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s, color 0.2s;
+    }
+    .ctrl-btn:hover {
+      background: var(--bg-card);
+      color: var(--accent);
+    }
+    #font-scale-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0 6px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* Progress Bar */
+    .progress-wrap {
+      max-width: 960px;
+      margin: 10px auto 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+    .progress-track {
+      flex: 1;
+      height: 6px;
+      background: var(--bg-subtle);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      width: 0%;
+      transition: width 0.35s ease;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 960px;
+      margin: 18px auto;
+      padding: 0 16px;
+    }
+    .view-section { display: none; }
+    .view-section.active { display: block; animation: fadeIn 0.25s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Legend Banner */
+    .legend-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .legend-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .badge {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 99px;
+      border: 1px solid;
+    }
+    .badge-forbidden { color: var(--forbidden); background: var(--forbidden-bg); border-color: var(--forbidden-border); }
+    .badge-permissible { color: var(--permissible); background: var(--permissible-bg); border-color: var(--permissible-border); }
+    .badge-number { color: var(--number-color); background: var(--number-bg); border-color: var(--number-border); }
+
+    /* Mind Map Radial & Mobile Grid */
+    .mindmap-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .central-node {
+      background: var(--accent-soft);
+      border: 2px solid var(--accent);
+      border-radius: 16px;
+      padding: 16px 24px;
+      text-align: center;
+      max-width: 340px;
+      margin: 0 auto 20px;
+    }
+    .central-pill {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 12px;
+      border-radius: 99px;
+      margin-bottom: 6px;
+    }
+    .central-node h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .central-node p {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (min-width: 720px) {
+      .branches-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    .branch-card {
+      background: var(--bg-subtle);
+      border: 1.5px solid var(--border-color);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      position: relative;
+    }
+    .branch-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      background: var(--bg-card);
+    }
+    .branch-card.visited {
+      border-color: var(--permissible-border);
+    }
+    .branch-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .branch-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .branch-num {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+    .branch-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    /* Relations Box */
+    .relations-card {
+      margin-top: 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .relations-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .rel-item {
+      padding: 10px 12px;
+      background: var(--bg-subtle);
+      border-radius: 10px;
+      margin-bottom: 8px;
+      border-right: 3px solid var(--accent);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 600px;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+    }
+    .modal-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-subtle);
+    }
+    .modal-header h3 { font-size: 1.15rem; color: var(--accent); }
+    .close-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+    .modal-body {
+      padding: 20px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .modal-body ul {
+      padding-right: 20px;
+    }
+    .modal-body li {
+      margin-bottom: 8px;
+    }
+    .modal-footer {
+      padding: 12px 18px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-subtle);
+    }
+    .nav-pill {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .nav-pill:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Flowcharts (Collapsible) */
+    .flow-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    .flow-tab {
+      padding: 8px 14px;
+      border-radius: 99px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .flow-tab.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .flow-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .flow-canvas {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .flow-node {
+      width: 100%;
+      max-width: 480px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-subtle);
+    }
+    .flow-node.start {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+    .flow-node.question {
+      border-style: dashed;
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+    .flow-node.result-good {
+      background: var(--permissible-bg);
+      border-color: var(--permissible-border);
+      color: var(--permissible);
+      font-weight: 600;
+    }
+    .flow-node.result-warn {
+      background: var(--forbidden-bg);
+      border-color: var(--forbidden-border);
+      color: var(--forbidden);
+      font-weight: 600;
+    }
+    .flow-arrow {
+      width: 2px;
+      height: 24px;
+      background: var(--accent);
+      position: relative;
+      margin: 2px 0;
+    }
+    .flow-arrow::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: -4px;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      border-top: 6px solid var(--accent);
+    }
+    .branch-choices {
+      display: flex;
+      gap: 10px;
+      margin: 8px 0;
+    }
+    .choice-btn {
+      padding: 7px 20px;
+      border-radius: 99px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .choice-btn.selected-yes {
+      background: var(--permissible);
+      color: #fff;
+      border-color: var(--permissible);
+    }
+    .choice-btn.selected-no {
+      background: var(--forbidden);
+      color: #fff;
+      border-color: var(--forbidden);
+    }
+
+    /* Summary & Flashcards */
+    .mode-switch {
+      display: flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 4px;
+      margin-bottom: 16px;
+    }
+    .mode-btn {
+      flex: 1;
+      padding: 9px;
+      border: none;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .mode-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .accordion-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .accordion-header {
+      width: 100%;
+      padding: 15px 18px;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-align: right;
+    }
+    .accordion-header:hover { color: var(--accent); }
+    .accordion-content {
+      display: none;
+      padding: 0 18px 18px;
+      border-top: 1px solid var(--border-color);
+    }
+    .accordion-item.open .accordion-content { display: block; padding-top: 14px; }
+
+    .matn-box {
+      background: var(--bg-subtle);
+      border-right: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    /* Flashcard */
+    .flashcard {
+      background: var(--bg-card);
+      border: 2px solid var(--accent-border);
+      border-radius: 18px;
+      padding: 28px 20px;
+      min-height: 260px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+    .fc-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 12px;
+      border-radius: 99px;
+      margin-bottom: 14px;
+    }
+    .fc-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Table */
+    .table-tools {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+    .table-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+    }
+    th, td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    th {
+      background: var(--bg-subtle);
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .quiz-hidden {
+      background: var(--accent-soft);
+      color: transparent !important;
+      border-radius: 8px;
+      cursor: pointer;
+      user-select: none;
+      position: relative;
+    }
+    .quiz-hidden::after {
+      content: 'اضغط للكشف';
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Semantic inline highlights */
+    .hl-num { color: var(--number-color); font-weight: 700; }
+    .hl-forbid { color: var(--forbidden); font-weight: 700; }
+    .hl-allow { color: var(--permissible); font-weight: 700; }
+
+    /* Bottom Navigation */
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-around;
+      padding: 6px 8px;
+      z-index: 50;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.12);
+    }
+    .nav-btn {
+      flex: 1;
+      max-width: 140px;
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 4px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .nav-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .toast {
+      position: fixed;
+      top: 76px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--permissible);
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 99px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      z-index: 100;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div id="toast" class="toast">تم نسخ البطاقة للمشاركة</div>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </div>
+      <div>
+        <h1>باب الحيض</h1>
+        <p>كتاب الطهارة · أخصر المختصرات · المذهب الحنبلي</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="control-group" title="تكبير وتصغير خط القراءة داخل البطاقات">
+        <button class="ctrl-btn" onclick="changeFontScale(-0.1)" aria-label="تصغير الخط">A-</button>
+        <span id="font-scale-label" onclick="resetFontScale()" title="إعادة ضبط الخط">١٠٠٪</span>
+        <button class="ctrl-btn" onclick="changeFontScale(0.1)" aria-label="تكبير الخط">A+</button>
+      </div>
+      <div class="control-group">
+        <button class="ctrl-btn" id="theme-toggle" onclick="toggleTheme()" aria-label="تبديل الوضع الليلي والنهاري">
+          <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg id="icon-moon" style="display:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="progress-wrap">
+    <span>إنجاز المدارسة:</span>
+    <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+    <span id="progress-text">٠٪</span>
+  </div>
+</header>
+
+<main>
+  <!-- 1. الخريطة المفاهيمية -->
+  <section id="view-map" class="view-section active">
+    <div class="legend-bar">
+      <div class="legend-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <span>اضغط على أي فرع لعرض بطاقته الكاملة:</span>
+      </div>
+      <div class="badges">
+        <span class="badge badge-forbidden">تحريم / كفارة</span>
+        <span class="badge badge-permissible">طهر / إباحة</span>
+        <span class="badge badge-number">مدد وأرقام</span>
+      </div>
+    </div>
+
+    <div class="mindmap-box">
+      <div class="central-node">
+        <span class="central-pill">المحور المركزي</span>
+        <h2>الحيض</h2>
+        <p>أخصر المختصرات · المذهب الحنبلي</p>
+      </div>
+
+      <div id="branches-grid" class="branches-grid"></div>
+    </div>
+
+    <div class="relations-card">
+      <h3>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        روابط بين المفاهيم
+      </h3>
+      <div class="rel-item scalable-sm"><strong>التمييز الصالح ←</strong> محكوم بأقل الحيض وأكثره: لا ينقص عن <span class="hl-num">يوم وليلة</span> ولا يزيد على <span class="hl-num">١٥ يومًا</span></div>
+      <div class="rel-item scalable-sm"><strong>المستحاضة ←</strong> حكمها حكم من حدثه دائم كصاحب سلس البول</div>
+      <div class="rel-item scalable-sm"><strong>الحامل إذا رأت دمًا ←</strong> دم فساد، وأحكامها أحكام المستحاضة</div>
+      <div class="rel-item scalable-sm"><strong>العادة ←</strong> تثبت بالتكرار <span class="hl-num">ثلاثًا</span>، وتقدَّم على التمييز</div>
+      <div class="rel-item scalable-sm"><strong>المبتدأة ←</strong> إن جاوز دمها <span class="hl-num">١٥ يومًا</span> انتقلت إلى أحكام المستحاضة</div>
+      <div class="rel-item scalable-sm"><strong>النفاس ←</strong> يأخذ أحكام الحيض، ومنها الكفارة، إلا العدة والبلوغ</div>
+    </div>
+  </section>
+
+  <!-- 2. المخططات الفرعية -->
+  <section id="view-charts" class="view-section">
+    <div class="flow-tabs" id="flow-tabs"></div>
+    <div class="flow-toolbar">
+      <span style="font-size:0.85rem; color:var(--text-secondary);">اختر (نعم) أو (لا) لفتح مسار المخطط تدريجيًا:</span>
+      <div style="display:flex; gap:6px;">
+        <button class="nav-pill" onclick="expandAllFlow()">فتح كل التفرعات</button>
+        <button class="nav-pill" onclick="resetFlow()">إعادة ضبط المسار</button>
+      </div>
+    </div>
+    <div id="flow-container" class="flow-canvas"></div>
+  </section>
+
+  <!-- 3. الملخص وبطاقات الاستذكار -->
+  <section id="view-summary" class="view-section">
+    <div class="mode-switch">
+      <button id="btn-mode-list" class="mode-btn active" onclick="setSummaryMode('list')">القراءة المتدرجة (العناوين)</button>
+      <button id="btn-mode-cards" class="mode-btn" onclick="setSummaryMode('cards')">بطاقات الاستذكار (Flashcards)</button>
+    </div>
+
+    <div id="summary-list-view"></div>
+
+    <div id="summary-cards-view" style="display:none;">
+      <div id="flashcard-box" class="flashcard" onclick="flipCard()"></div>
+      <div class="fc-controls">
+        <button class="nav-pill" onclick="prevCard()">→ السابقة</button>
+        <button class="nav-pill" onclick="shuffleCards()">خلط عشوائي</button>
+        <span id="fc-counter" style="font-size:0.85rem; font-weight:700; color:var(--text-secondary);">١ / ١١</span>
+        <button class="nav-pill" onclick="nextCard()">التالية ←</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. جدول المدد -->
+  <section id="view-table" class="view-section">
+    <div class="table-tools">
+      <input type="text" id="table-search" class="search-input" placeholder="ابحث في المسائل أو المقادير (مثل: النفاس، الذهب، ١٥)..." oninput="renderTable()">
+      <button id="quiz-toggle-btn" class="nav-pill" onclick="toggleQuizMode()">تفعيل وضع الاختبار</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>المسألة</th>
+            <th>المقدار</th>
+            <th>ملاحظة من الكتاب</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<!-- Modal for Mindmap Branches -->
+<div id="branch-modal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+  <div class="modal-panel">
+    <div class="modal-header">
+      <h3 id="modal-title"></h3>
+      <button class="close-btn" onclick="closeModal()">✕</button>
+    </div>
+    <div id="modal-body" class="modal-body scalable-text"></div>
+    <div class="modal-footer">
+      <button class="nav-pill" onclick="stepModal(-1)">→ الفرع السابق</button>
+      <button class="nav-pill" onclick="shareCurrentBranch()">مشاركة البطاقة</button>
+      <button class="nav-pill" onclick="stepModal(1)">الفرع التالي ←</button>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Navigation -->
+<nav class="bottom-nav">
+  <button class="nav-btn active" data-target="view-map" onclick="switchTab(this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+    <span>الخريطة</span>
+  </button>
+  <button class="nav-btn" data-target="view-charts" onclick="switchTab(this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+    <span>المخططات</span>
+  </button>
+  <button class="nav-btn" data-target="view-summary" onclick="switchTab(this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/></svg>
+    <span>الملخص</span>
+  </button>
+  <button class="nav-btn" data-target="view-table" onclick="switchTab(this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="9" x2="9" y2="21"/></svg>
+    <span>المدد</span>
+  </button>
+</nav>
+
+<script>
+const branchesData = [
+  {
+    title: "التعريف",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`,
+    content: `<ul>
+      <li><strong>لغة:</strong> السيلان</li>
+      <li><strong>شرعًا:</strong> دم طبيعة وجبلة ترخيه الرحم</li>
+      <li>يعتاد الأنثى إذا بلغت، في أوقات معلومة</li>
+    </ul>`
+  },
+  {
+    title: "السن والحال",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+    content: `<ul>
+      <li>لا حيض قبل <span class="hl-num">تمام تسع سنين</span></li>
+      <li>لا حيض بعد <span class="hl-num">خمسين سنة</span></li>
+      <li>لا حيض مع حمل</li>
+      <li>ما تراه في كل ذلك: <span class="hl-forbid">دم فساد</span></li>
+      <li>الحامل ترى الدم: حكمها كالمستحاضة</li>
+    </ul>`
+  },
+  {
+    title: "المدة",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>`,
+    content: `<ul>
+      <li><strong>أقله:</strong> <span class="hl-num">يوم وليلة (٢٤ ساعة)</span></li>
+      <li><strong>أكثره:</strong> <span class="hl-num">خمسة عشر يومًا</span></li>
+      <li><strong>غالبه:</strong> <span class="hl-num">ستة أو سبعة أيام</span></li>
+    </ul>`
+  },
+  {
+    title: "الطهر",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>`,
+    content: `<ul>
+      <li><strong>أقل الطهر بين حيضتين:</strong> <span class="hl-num">ثلاثة عشر يومًا</span></li>
+      <li><strong>لا حد لأكثره</strong></li>
+    </ul>`
+  },
+  {
+    title: "ما يترتب عليه",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
+    content: `<ul>
+      <li><span class="hl-forbid">يحرم فعل الصلاة والصوم</span> (يلزمها قضاء الصوم لا الصلاة)</li>
+      <li><strong>الوطء في الفرج:</strong> <span class="hl-forbid">يجب دينار أو نصفه</span> على التخيير (<span class="hl-num">٤٫٢٥ جم ذهب</span>)</li>
+      <li><strong>المباشرة فيما دون الفرج:</strong> <span class="hl-allow">مباحة</span>، ويسن ستر الفرج</li>
+    </ul>`
+  },
+  {
+    title: "المبتدأة",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>`,
+    content: `<ul>
+      <li>ترى الدم أول مرة بعد <span class="hl-num">تمام تسع</span></li>
+      <li>تجلس <span class="hl-num">أقله</span> ثم <span class="hl-allow">تغتسل وتصلي</span></li>
+      <li>لم يجاوز <span class="hl-num">١٥</span>: تغتسل عند انقطاعه</li>
+      <li>تكرر <span class="hl-num">ثلاثًا</span>: حيض وعادة، تقضي ما وجب فيه</li>
+      <li>جاوز <span class="hl-num">١٥</span>: مستحاضة</li>
+    </ul>`
+  },
+  {
+    title: "المستحاضة",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>`,
+    content: `<ul>
+      <li><strong>المعتادة:</strong> تقدم عادتها ولو مميزة</li>
+      <li><strong>المميزة:</strong> تجلس المتميز إن صلح</li>
+      <li><strong>غير المميزة:</strong> <span class="hl-num">أقله ثم غالبه</span></li>
+      <li><strong>يلزمها:</strong> غسل المحل، عصبه، الوضوء لوقت كل صلاة إن خرج شيء، نية الاستباحة</li>
+      <li><span class="hl-forbid">يحرم وطؤها إلا مع خوف الزنا</span></li>
+    </ul>`
+  },
+  {
+    title: "النفاس",
+    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
+    content: `<ul>
+      <li>دم ترخيه الرحم مع ولادة أو قبلها <span class="hl-num">بيومين أو ثلاثة</span> مع أمارة</li>
+      <li><strong>أكثره:</strong> <span class="hl-num">أربعون يومًا</span>، ولا حد لأقله</li>
+      <li>النقاء زمنه <span class="hl-allow">طهر</span>، يكره فيه الوطء</li>
+      <li>كالحيض في أحكامه إلا العدة والبلوغ</li>
+    </ul>`
+  }
+];
+
+const summaryData = [
+  {
+    title: "ما هو الحيض؟",
+    short: "الحيض دمٌ طبيعي يخرج من المرأة في أيام معروفة.",
+    details: `<ul>
+      <li><strong>معناه في اللغة:</strong> السيلان.</li>
+      <li><strong>معناه في الشرع:</strong> دم طبيعة وجبلة، تُخرجه الرحم، يأتي الأنثى إذا بلغت، في أوقات معلومة.</li>
+    </ul>`
+  },
+  {
+    title: "متى لا يكون الدم حيضًا؟",
+    short: "لا يكون الدم حيضًا في ثلاث حالات: مع الحمل، وبعد الخمسين، وقبل تمام تسع سنين.",
+    details: `<ul>
+      <li><strong>قبل تمام تسع سنين:</strong> لا يُحكم بأنه حيض.</li>
+      <li><strong>بعد خمسين سنة:</strong> دم فساد على المذهب.</li>
+      <li><strong>الحامل إذا رأت دمًا:</strong> دم فساد، وتُعامل معاملة المستحاضة، فتتوضأ لكل صلاة.</li>
+    </ul>`
+  },
+  {
+    title: "كم يومًا يستمر الحيض؟",
+    short: "أقله يوم وليلة، وأكثره خمسة عشر يومًا، وأغلبه ستة أيام أو سبعة.",
+    details: `<ul>
+      <li><strong>أقله:</strong> يوم وليلة، أي أربع وعشرون ساعة.</li>
+      <li><strong>أكثره:</strong> خمسة عشر يومًا.</li>
+      <li><strong>غالبه:</strong> ستة أيام أو سبعة.</li>
+    </ul>`
+  },
+  {
+    title: "الطهر بين الحيضتين",
+    short: "لا يكون الطهر بين حيضتين أقل من ثلاثة عشر يومًا، ولا حد لأطوله.",
+    details: `<ul>
+      <li><strong>أقله:</strong> ثلاثة عشر يومًا.</li>
+      <li><strong>أكثره:</strong> لا حد له، وقد لا تعود الدورة إلى بعض النساء، وقد تطول مدة الانقطاع.</li>
+    </ul>`
+  },
+  {
+    title: "الصلاة والصوم",
+    short: "لا تصلي الحائض ولا تصوم، وبعد طهرها تقضي الصوم دون الصلاة.",
+    details: `<ul>
+      <li>يحرم عليها أن تصلي أو تصوم.</li>
+      <li><strong>الصوم:</strong> تقضيه.</li>
+      <li><strong>الصلاة:</strong> لا تقضيها.</li>
+    </ul>`
+  },
+  {
+    title: "الوطء والمباشرة والكفارة",
+    short: "الوطء في الفرج حرام وفيه كفارة، والاستمتاع بما دون الفرج مباح.",
+    details: `<ul>
+      <li><strong>الكفارة:</strong> دينار أو نصف دينار، يختار أيهما شاء (الدينار = ٤٫٢٥ جم من الذهب).</li>
+      <li><strong>المباشرة:</strong> ما دون الجماع من اللمس والتقبيل؛ يباح للزوج الاستمتاع بكل شيء ما عدا الفرج، ويسن ستر الفرج.</li>
+    </ul>`
+  },
+  {
+    title: "المبتدأة",
+    short: "المبتدأة تجلس يومًا وليلة ثم تغتسل وتصلي، ولا يثبت حيضها حتى يتكرر ثلاثة أشهر.",
+    details: `<ol style="padding-right:20px;">
+      <li>أول ما ترى الدم أو الصفرة أو الكدرة: تترك الصلاة والصوم يومًا وليلة، وهذا أقل الحيض.</li>
+      <li>بعد اليوم والليلة: تغتسل وتصلي وتصوم، حتى لو كان الدم مستمرًا. ولا تصلي قبل أن تغتسل.</li>
+      <li>إذا انقطع الدم قبل خمسة عشر يومًا: تغتسل مرة ثانية.</li>
+      <li>إذا تكرر ذلك ثلاثة أشهر: ثبت أنه حيض، وصارت معتادة لا مستحاضة، وتقضي ما وجب في تلك الأيام كالصوم لا الصلاة.</li>
+      <li>إذا اختلف عدد الأيام تأخذ بالعدد الذي تكرر في الأشهر الثلاثة (مثال: ٨ أيام ثم ٥ ثم ٦، فتجلس في الشهر الرابع ٥ أيام).</li>
+      <li>إذا أيست قبل أن يتكرر، أو لم يعد الدم، فلا قضاء عليها.</li>
+    </ol>`
+  },
+  {
+    title: "المستحاضة",
+    short: "إذا زاد الدم على خمسة عشر يومًا فهي مستحاضة: تعمل بعادتها، فإن لم تكن لها عادة فبالتمييز، فإن لم يكن تمييز جلست أقل الحيض ثم غالبه.",
+    details: `<ol style="padding-right:20px;">
+      <li><strong>العادة:</strong> إن كانت لها عادة جلستها، حتى لو كان دمها مميزًا، لأن العادة أقوى من التمييز.</li>
+      <li><strong>التمييز:</strong> إن لم تكن لها عادة وكان دمها مميزًا (الثخين أو الأسود أو المنتن)، جلست أيام الدم المميز بشرط أن لا يقل عن يوم وليلة ولا يزيد على ١٥ يومًا.</li>
+      <li><strong>لا عادة ولا تمييز:</strong> جلست يومًا وليلة في الأشهر الثلاثة الأولى، ثم في الشهر الرابع ستة أيام أو سبعة بالتحري (تسأل قريباتها).</li>
+    </ol>`
+  },
+  {
+    title: "طهارة المستحاضة ومن حدثه دائم",
+    short: "المستحاضة مثل صاحب سلس البول: تغسل المحل وتربطه، وتتوضأ لكل صلاة إن خرج شيء، وتنوي استباحة الصلاة.",
+    details: `<ol style="padding-right:20px;">
+      <li>تغسل المحل الملوث.</li>
+      <li>تعصبه، أي تربطه.</li>
+      <li>إذا دخل وقت الصلاة وقد خرج شيء: تتوضأ. وإن لم يخرج شيء فلا يجب الوضوء ولا يبطل.</li>
+      <li>تنوي بوضوئها استباحة الصلاة، ولا يصح أن تنوي رفع الحدث.</li>
+    </ol>`
+  },
+  {
+    title: "وطء المستحاضة",
+    short: "لا يجوز وطء المستحاضة، إلا إذا خاف أحد الزوجين على نفسه الوقوع في الزنا.",
+    details: `<p>فلا يجوز وطء المستحاضة إلا مع خوف الزنا، لأن المستحاضة قد تطول استحاضتها.</p>`
+  },
+  {
+    title: "النفاس",
+    short: "أكثر النفاس أربعون يومًا، ولا حد لأقله، وأحكامه أحكام الحيض إلا في العدة والبلوغ.",
+    details: `<ul>
+      <li><strong>ما هو النفاس؟</strong> دم يخرج من الرحم مع الولادة، أو قبلها بيومين أو ثلاثة إذا كانت معه علامة على الولادة كالألم (ولا تُحسب من الأربعين).</li>
+      <li><strong>إذا طهرت قبل الأربعين:</strong> هي طاهر تصلي وتصوم، لكن يكره وطؤها خلال الأربعين. وضابط النقاء أن تدخل قطنة فتخرج نظيفة.</li>
+      <li><strong>بماذا يختلف عن الحيض؟</strong> في أمرين: <strong>العدة</strong> (لا يُحسب النفاس من القروء) و<strong>البلوغ</strong> (لا يحصل به البلوغ).</li>
+    </ul>`
+  }
+];
+
+const tableData = [
+  { issue: "أول سن الحيض", amount: "تمام ٩ سنين", note: "ما قبله لا يحكم بكونه حيضًا" },
+  { issue: "آخر سن الحيض", amount: "٥٠ سنة", note: "ما بعده دم فساد على المذهب" },
+  { issue: "أقل الحيض", amount: "يوم وليلة", note: "٢٤ ساعة" },
+  { issue: "أكثر الحيض", amount: "١٥ يومًا", note: "ما زاد عليه استحاضة" },
+  { issue: "غالب الحيض", amount: "٦ أو ٧ أيام", note: "تجلسه غير المميزة بالتحري" },
+  { issue: "أقل الطهر بين حيضتين", amount: "١٣ يومًا", note: "لا حد لأكثره" },
+  { issue: "ثبوت العادة", amount: "٣ أشهر", note: "تكرار الدم ثلاث مرات" },
+  { issue: "كفارة الوطء", amount: "دينار أو نصفه", note: "الدينار ٤٫٢٥ جم ذهب، على التخيير" },
+  { issue: "سن الواطئ والموطوءة", amount: "١٠ / ٩ سنين", note: "من يطأ مثله، ومن يوطأ مثلها" },
+  { issue: "أكثر النفاس", amount: "٤٠ يومًا", note: "لا حد لأقله" },
+  { issue: "الدم قبل الولادة", amount: "يومان أو ثلاثة", note: "نفاس مع أمارة، ولا يحسب من الأربعين" }
+];
+
+const flowsData = [
+  {
+    id: "mubtadiah",
+    title: "المبتدأة: ماذا تفعل؟",
+    start: "المبتدأة: رأت الدم أول مرة بعد تمام تسع سنين",
+    step1: "تجلس أقل الحيض يومًا وليلة، ثم تغتسل وتصلي وتصوم ولو لم ينقطع",
+    q1: "هل جاوز دمها خمسة عشر يومًا؟",
+    yes1: { type: "result-warn", text: "مستحاضة ← انتقل إلى مخطط المستحاضة", jumpTo: 1 },
+    no1: {
+      text: "تغتسل مرة أخرى إذا انقطع",
+      q2: "هل تكرر ثلاثة أشهر؟",
+      yes2: { type: "result-good", text: "صار حيضًا وعادة: تقضي ما وجب فيه كالصوم لا الصلاة، وتجلس المتكرر في الشهر الرابع" },
+      no2: { type: "result-good", text: "أيست قبله أو لم يعد: لا يجب عليها قضاء ما وجب فيه" }
+    }
+  },
+  {
+    id: "mustahadah",
+    title: "المستحاضة: عادة أم تمييز؟",
+    start: "جاوز الدم أكثر الحيض (١٥ يومًا): مستحاضة",
+    step1: "العادة مقدمة على التمييز، وهذا هو المذهب",
+    q1: "هل لها عادة سابقة؟",
+    yes1: { type: "result-good", text: "المعتادة: تجلس عادتها ولو كانت مميزة" },
+    no1: {
+      text: "لا عادة لها (مبتدأة)",
+      q2: "هل دمها متميز تمييزًا صالحًا (ثخين/أسود/منتن بين يوم وليلة و١٥ يومًا)؟",
+      yes2: { type: "result-good", text: "تجلس المتميز من الشهر الأول والثاني دون انتظار التكرار" },
+      no2: { type: "result-warn", text: "دم مطبق بصفة واحدة: تجلس أقل الحيض في الأشهر الثلاثة الأولى، ثم في الشهر الرابع غالب الحيض (٦ أو ٧ أيام بالتحري)" }
+    }
+  },
+  {
+    id: "kaffarah",
+    title: "متى تجب كفارة الوطء؟",
+    start: "وطء الحائض",
+    step1: "النظر في موضع الاستمتاع",
+    q1: "هل كان الوطء في الفرج؟",
+    yes1: { type: "result-warn", text: "تجب الكفارة: دينار أو نصفه على التخيير (الدينار ٤٫٢٥ جم ذهب)" },
+    no1: { type: "result-good", text: "مباشرة فيما دونه: مباحة، ويسن ستر الفرج" }
+  },
+  {
+    id: "taharah",
+    title: "طهارة المستحاضة",
+    start: "المستحاضة ومن حدثه دائم كسلس البول",
+    step1: "١. غسل المحل الملوث — ٢. عصب المحل أي ربطه",
+    q1: "دخل وقت الصلاة: هل خرج شيء؟",
+    yes1: { type: "result-warn", text: "يجب الوضوء لوقت كل صلاة بنية استباحة الصلاة، لا رفع الحدث، ويصلي بها ما شاء في الوقت" },
+    no1: { type: "result-good", text: "لا يجب الوضوء ولا يبطل" }
+  }
+];
+
+// State
+let currentScale = parseFloat(localStorage.getItem('hayd_font_scale') || '1');
+let visitedSet = new Set(JSON.parse(localStorage.getItem('hayd_visited') || '[]'));
+let currentBranchIdx = 0;
+let currentFlowIdx = 0;
+let flowChoices = { q1: null, q2: null };
+let cardOrder = summaryData.map((_, i) => i);
+let currentCardIdx = 0;
+let isCardFlipped = false;
+let quizMode = false;
+
+function toArabicDigits(num) {
+  return num.toString().replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+}
+
+function applyFontScale() {
+  document.documentElement.style.setProperty('--content-scale', currentScale);
+  document.getElementById('font-scale-label').textContent = toArabicDigits(Math.round(currentScale * 100)) + '٪';
+  localStorage.setItem('hayd_font_scale', currentScale);
+}
+
+function changeFontScale(delta) {
+  currentScale = Math.min(1.5, Math.max(0.85, Math.round((currentScale + delta) * 100) / 100));
+  applyFontScale();
+}
+
+function resetFontScale() {
+  currentScale = 1;
+  applyFontScale();
+}
+
+function toggleTheme() {
+  const html = document.documentElement;
+  html.classList.toggle('dark');
+  const isDark = html.classList.contains('dark');
+  document.getElementById('icon-sun').style.display = isDark ? 'block' : 'none';
+  document.getElementById('icon-moon').style.display = isDark ? 'none' : 'block';
+  localStorage.setItem('hayd_theme', isDark ? 'dark' : 'light');
+}
+
+function markVisited(key) {
+  visitedSet.add(key);
+  localStorage.setItem('hayd_visited', JSON.stringify([...visitedSet]));
+  updateProgress();
+}
+
+function updateProgress() {
+  const total = branchesData.length + summaryData.length;
+  const pct = Math.min(100, Math.round((visitedSet.size / total) * 100));
+  document.getElementById('progress-fill').style.width = pct + '%';
+  document.getElementById('progress-text').textContent = toArabicDigits(pct) + '٪';
+}
+
+function switchTab(btn) {
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
+  document.getElementById(btn.dataset.target).classList.add('active');
+}
+
+// Render Mindmap
+function renderBranches() {
+  const grid = document.getElementById('branches-grid');
+  grid.innerHTML = branchesData.map((b, i) => `
+    <div class="branch-card ${visitedSet.has('b_' + i) ? 'visited' : ''}" onclick="openBranch(${i})">
+      <div class="branch-top">
+        <div class="branch-icon">${b.icon}</div>
+        <span class="branch-num">الفرع ${toArabicDigits(i + 1)} ›</span>
+      </div>
+      <div class="branch-title">${b.title}</div>
+    </div>
+  `).join('');
+}
+
+function openBranch(idx) {
+  currentBranchIdx = idx;
+  const b = branchesData[idx];
+  document.getElementById('modal-title').textContent = b.title;
+  document.getElementById('modal-body').innerHTML = b.content;
+  document.getElementById('branch-modal').classList.add('open');
+  markVisited('b_' + idx);
+  renderBranches();
+}
+
+function closeModal() {
+  document.getElementById('branch-modal').classList.remove('open');
+}
+
+function stepModal(dir) {
+  const next = (currentBranchIdx + dir + branchesData.length) % branchesData.length;
+  openBranch(next);
+}
+
+function shareCurrentBranch() {
+  const b = branchesData[currentBranchIdx];
+  const tmp = document.createElement('div');
+  tmp.innerHTML = b.content;
+  const text = `باب الحيض (أخصر المختصرات) — ${b.title}:
+${tmp.innerText.trim()}`;
+  navigator.clipboard?.writeText(text);
+  showToast();
+}
+
+function showToast() {
+  const t = document.getElementById('toast');
+  t.style.display = 'block';
+  setTimeout(() => t.style.display = 'none', 2200);
+}
+
+// Flowcharts
+function renderFlowTabs() {
+  const container = document.getElementById('flow-tabs');
+  container.innerHTML = flowsData.map((f, i) => `
+    <button class="flow-tab ${i === currentFlowIdx ? 'active' : ''}" onclick="selectFlow(${i})">${f.title}</button>
+  `).join('');
+}
+
+function selectFlow(idx) {
+  currentFlowIdx = idx;
+  flowChoices = { q1: null, q2: null };
+  renderFlowTabs();
+  renderFlowCanvas();
+}
+
+function resetFlow() {
+  flowChoices = { q1: null, q2: null };
+  renderFlowCanvas();
+}
+
+function expandAllFlow() {
+  flowChoices = { q1: 'all', q2: 'all' };
+  renderFlowCanvas();
+}
+
+function setFlowChoice(q, val) {
+  flowChoices[q] = val;
+  if (q === 'q1') flowChoices.q2 = null;
+  renderFlowCanvas();
+}
+
+function renderFlowCanvas() {
+  const f = flowsData[currentFlowIdx];
+  const box = document.getElementById('flow-container');
+  let html = `
+    <div class="flow-node start scalable-text">${f.start}</div>
+    <div class="flow-arrow"></div>
+    <div class="flow-node scalable-text">${f.step1}</div>
+    <div class="flow-arrow"></div>
+    <div class="flow-node question scalable-text">${f.q1}</div>
+    <div class="branch-choices">
+      <button class="choice-btn ${flowChoices.q1 === 'yes' ? 'selected-yes' : ''}" onclick="setFlowChoice('q1','yes')">نعم</button>
+      <button class="choice-btn ${flowChoices.q1 === 'no' ? 'selected-no' : ''}" onclick="setFlowChoice('q1','no')">لا</button>
+    </div>
+  `;
+
+  if (flowChoices.q1 === 'yes' || flowChoices.q1 === 'all') {
+    const jumpAttr = f.yes1.jumpTo !== undefined ? `style="cursor:pointer" onclick="selectFlow(${f.yes1.jumpTo})"` : '';
+    html += `
+      <div class="flow-arrow"></div>
+      <div class="flow-node ${f.yes1.type} scalable-text" ${jumpAttr}><strong>[نعم]</strong> ${f.yes1.text}</div>
+    `;
+  }
+
+  if (flowChoices.q1 === 'no' || flowChoices.q1 === 'all') {
+    html += `<div class="flow-arrow"></div>`;
+    if (f.no1.q2) {
+      html += `
+        <div class="flow-node scalable-text"><strong>[لا]</strong> ${f.no1.text}</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node question scalable-text">${f.no1.q2}</div>
+        <div class="branch-choices">
+          <button class="choice-btn ${flowChoices.q2 === 'yes' ? 'selected-yes' : ''}" onclick="setFlowChoice('q2','yes')">نعم</button>
+          <button class="choice-btn ${flowChoices.q2 === 'no' ? 'selected-no' : ''}" onclick="setFlowChoice('q2','no')">لا</button>
+        </div>
+      `;
+      if (flowChoices.q2 === 'yes' || flowChoices.q2 === 'all') {
+        html += `<div class="flow-arrow"></div><div class="flow-node ${f.no1.yes2.type} scalable-text"><strong>[نعم]</strong> ${f.no1.yes2.text}</div>`;
+      }
+      if (flowChoices.q2 === 'no' || flowChoices.q2 === 'all') {
+        html += `<div class="flow-arrow"></div><div class="flow-node ${f.no1.no2.type} scalable-text"><strong>[لا]</strong> ${f.no1.no2.text}</div>`;
+      }
+    } else {
+      html += `<div class="flow-node ${f.no1.type} scalable-text"><strong>[لا]</strong> ${f.no1.text}</div>`;
+    }
+  }
+
+  box.innerHTML = html;
+}
+
+// Summary & Flashcards
+function renderSummaryList() {
+  const container = document.getElementById('summary-list-view');
+  container.innerHTML = summaryData.map((s, i) => `
+    <div class="accordion-item" id="acc-${i}">
+      <button class="accordion-header" onclick="toggleAccordion(${i})">
+        <span>${toArabicDigits(i + 1)}. ${s.title}</span>
+        <span>+</span>
+      </button>
+      <div class="accordion-content">
+        <div class="matn-box scalable-matn">${s.short}</div>
+        <div class="scalable-text">${s.details}</div>
+        <div style="margin-top:12px; text-align:left;">
+          <button class="nav-pill" onclick="shareSummary(${i})">مشاركة المسألة</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function toggleAccordion(idx) {
+  const item = document.getElementById('acc-' + idx);
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.accordion-item').forEach(el => {
+    el.classList.remove('open');
+    el.querySelector('.accordion-header span:last-child').textContent = '+';
+  });
+  if (!wasOpen) {
+    item.classList.add('open');
+    item.querySelector('.accordion-header span:last-child').textContent = '−';
+    markVisited('s_' + idx);
+  }
+}
+
+function shareSummary(idx) {
+  const s = summaryData[idx];
+  const tmp = document.createElement('div');
+  tmp.innerHTML = s.details;
+  const text = `باب الحيض — ${s.title}:
+${s.short}
+${tmp.innerText.trim()}`;
+  navigator.clipboard?.writeText(text);
+  showToast();
+}
+
+function setSummaryMode(mode) {
+  document.getElementById('btn-mode-list').classList.toggle('active', mode === 'list');
+  document.getElementById('btn-mode-cards').classList.toggle('active', mode === 'cards');
+  document.getElementById('summary-list-view').style.display = mode === 'list' ? 'block' : 'none';
+  document.getElementById('summary-cards-view').style.display = mode === 'cards' ? 'block' : 'none';
+  if (mode === 'cards') renderFlashcard();
+}
+
+function renderFlashcard() {
+  const realIdx = cardOrder[currentCardIdx];
+  const item = summaryData[realIdx];
+  const box = document.getElementById('flashcard-box');
+  document.getElementById('fc-counter').textContent = `${toArabicDigits(currentCardIdx + 1)} / ${toArabicDigits(summaryData.length)}`;
+  if (!isCardFlipped) {
+    box.innerHTML = `
+      <span class="fc-tag">السؤال / المسألة (اضغط لقلب البطاقة)</span>
+      <h3 class="scalable-matn" style="font-weight:700;">${item.title}</h3>
+    `;
+  } else {
+    markVisited('s_' + realIdx);
+    box.innerHTML = `
+      <span class="fc-tag">الحكم والتفصيل</span>
+      <p class="scalable-matn" style="color:var(--accent); margin-bottom:10px;">${item.short}</p>
+      <div class="scalable-sm" style="text-align:right; width:100%;">${item.details}</div>
+    `;
+  }
+}
+
+function flipCard() {
+  isCardFlipped = !isCardFlipped;
+  renderFlashcard();
+}
+
+function nextCard() {
+  currentCardIdx = (currentCardIdx + 1) % summaryData.length;
+  isCardFlipped = false;
+  renderFlashcard();
+}
+
+function prevCard() {
+  currentCardIdx = (currentCardIdx - 1 + summaryData.length) % summaryData.length;
+  isCardFlipped = false;
+  renderFlashcard();
+}
+
+function shuffleCards() {
+  cardOrder.sort(() => Math.random() - 0.5);
+  currentCardIdx = 0;
+  isCardFlipped = false;
+  renderFlashcard();
+}
+
+// Table
+function toggleQuizMode() {
+  quizMode = !quizMode;
+  document.getElementById('quiz-toggle-btn').textContent = quizMode ? 'إلغاء وضع الاختبار' : 'تفعيل وضع الاختبار';
+  renderTable();
+}
+
+function renderTable() {
+  const q = document.getElementById('table-search').value.trim();
+  const tbody = document.getElementById('table-body');
+  const filtered = tableData.filter(r => r.issue.includes(q) || r.amount.includes(q) || r.note.includes(q));
+  tbody.innerHTML = filtered.map(r => `
+    <tr class="scalable-sm">
+      <td><strong>${r.issue}</strong></td>
+      <td class="${quizMode ? 'quiz-hidden' : ''}" onclick="this.classList.remove('quiz-hidden')"><span class="hl-num">${r.amount}</span></td>
+      <td>${r.note}</td>
+    </tr>
+  `).join('');
+}
+
+// Init
+(function init() {
+  const savedTheme = localStorage.getItem('hayd_theme');
+  if (savedTheme === 'light') {
+    document.documentElement.classList.remove('dark');
+    document.getElementById('icon-sun').style.display = 'none';
+    document.getElementById('icon-moon').style.display = 'block';
+  }
+  applyFontScale();
+  updateProgress();
+  renderBranches();
+  renderFlowTabs();
+  renderFlowCanvas();
+  renderSummaryList();
+  renderTable();
+})();
+</script>
+</body>
+</html>
