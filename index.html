@@ -701,6 +701,10 @@
       user-select: none;
       position: relative;
     }
+    .quiz-hidden * {
+      opacity: 0 !important;
+      pointer-events: none;
+    }
     .quiz-hidden::after {
       content: 'اضغط للكشف';
       color: var(--accent);
